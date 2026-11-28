@@ -1,10 +1,8 @@
-
-
 #include <iostream>
-
+using namespace std;
 int main()
 {
-     cout<<"Hello World";
+    cout<<"---- SCHOLARSHIP TRACKING SYSTEM ----";
 
     return 0;
 }
